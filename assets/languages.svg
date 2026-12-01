@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Language share across public repositories: Python 52.80 percent, Jupyter Notebook 47.20 percent">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0F1F"/><stop offset="100%" stop-color="#141B35"/>
+    </linearGradient>
+    <clipPath id="fr"><rect width="1200" height="200" rx="12"/></clipPath>
+    <clipPath id="bar"><rect x="40" y="96" width="1120" height="18" rx="9"/></clipPath>
+  </defs>
+  <g clip-path="url(#fr)" font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif">
+    <rect width="1200" height="200" fill="url(#bg)"/>
+    <text x="40" y="46" fill="#67E8F9" font-size="13" font-weight="600" letter-spacing="2.8">LANGUAGE SHARE &#183; PUBLIC REPOSITORIES</text>
+    <text x="40" y="72" fill="#94A3B8" font-size="14.5">2,004,059 bytes across two repositories</text>
+    <g clip-path="url(#bar)"><rect x="40.00" y="96" width="591.38" height="18" fill="#3572A5"/><rect x="631.38" y="96" width="528.62" height="18" fill="#DA5B0B"/></g>
+    <circle cx="46" cy="153" r="6" fill="#3572A5"/><text x="62" y="158" fill="#CBD5E1" font-size="16" font-weight="500">Python</text><text x="120" y="158" fill="#67E8F9" font-size="16" font-weight="600">52.80%</text><circle cx="187.6" cy="153" r="6" fill="#DA5B0B"/><text x="203.6" y="158" fill="#CBD5E1" font-size="16" font-weight="500">Jupyter Notebook</text><text x="347" y="158" fill="#67E8F9" font-size="16" font-weight="600">47.20%</text>
+    <text x="40" y="178" fill="#64748B" font-size="13.5">What these projects happen to be written in, not a measure of proficiency.</text>
+    <rect x="0.5" y="0.5" width="1199" height="199" rx="12" fill="none" stroke="#7C3AED" stroke-opacity="0.28"/>
+  </g>
+</svg>

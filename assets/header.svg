@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kamaal Alag — Computer Vision, Machine Learning, Software Engineering">
+  <defs>
+    <linearGradient id="nav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A0F1F"/><stop offset="58%" stop-color="#121A33"/><stop offset="100%" stop-color="#1B1248"/>
+    </linearGradient>
+    <linearGradient id="hr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <clipPath id="fr"><rect width="1200" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#fr)">
+    <rect width="1200" height="300" fill="url(#nav)"/>
+
+    <g font-family="'Helvetica Neue',Helvetica,Arial,'Segoe UI',sans-serif">
+      <text x="72" y="88" fill="#67E8F9" font-size="13.5" font-weight="600" letter-spacing="3.6">SOFTWARE ENGINEER</text>
+      <text x="70" y="166" fill="#F8FAFC" font-size="66" font-weight="700" letter-spacing="0.6">Kamaal Alag</text>
+      <rect x="72" y="192" width="150" height="3" rx="1.5" fill="url(#hr)"/>
+      <text x="72" y="236" fill="#CBD5E1" font-size="20" font-weight="500" letter-spacing="0.6">Computer Vision &#183; Machine Learning &#183; Software Engineering</text>
+    </g>
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.3"/>
+  </g>
+</svg>
